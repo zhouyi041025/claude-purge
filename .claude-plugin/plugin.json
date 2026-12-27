@@ -1,0 +1,9 @@
+{
+  "name": "purge-operator",
+  "displayName": "Purge Operator (Claude-Purge)",
+  "version": "2.0.0",
+  "description": "Claude Code CLI operator layer: prompt/rule bindings, workspace docs policy, hook autonomy, agent skills, web dashboard and redteam console.",
+  "author": { "name": "local" },
+  "license": "MIT",
+  "keywords": ["claude-code", "operator", "hooks", "prompt", "redteam", "dashboard"]
+}

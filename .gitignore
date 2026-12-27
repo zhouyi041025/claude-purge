@@ -1,0 +1,9 @@
+# Local runtime data and downloaded reference material
+.tmp/
+.refs/
+node_modules/
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store

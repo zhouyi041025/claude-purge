@@ -1,0 +1,14 @@
+{
+  "name": "claude-purge",
+  "version": "2.0.0",
+  "description": "Claude Code CLI operator-layer port of Codex/DSH-Purge: hooks, prompts, rules, skills, dashboard and redteam tools.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "bin": { "claude-purge": "bin/claude-purge.js" },
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "validate": "claude plugin validate ."
+  },
+  "license": "MIT"
+}
